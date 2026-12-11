@@ -1,0 +1,23 @@
+[package]
+name = "sigmaos-shred"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["SigmaOS Contributors"]
+description = "SigmaOS shred — overwrite a file to hide its contents"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+name = "sigmaos_shred"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "shred"
+path = "src/main.rs"
+
+[dependencies]
+
+[dev-dependencies]
+pretty_assertions = "1.4"
