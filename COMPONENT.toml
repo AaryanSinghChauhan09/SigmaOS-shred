@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-shred"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "shred(1)-compatible secure file overwrite/removal"
+upstream = []
+
+[contract]
+provides = ["shred"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "Maintained"
