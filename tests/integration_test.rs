@@ -13,7 +13,7 @@ fn overwrites_content() {
     shred_file(p.to_str().unwrap(), &o).unwrap();
     let after = fs::read(&p).unwrap();
     assert_ne!(after, b"secret data here");
-    assert_eq!(after.len(), 17);
+    assert_eq!(after.len(), b"secret data here".len());
     let _ = fs::remove_file(&p);
 }
 
