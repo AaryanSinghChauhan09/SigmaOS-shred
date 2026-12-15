@@ -460,7 +460,9 @@ fn main() -> ExitCode {
             Err(RandErr::EndOfFile) => {
                 let mut m = prog_name();
                 m.extend_from_slice(b": ");
-                m.extend_from_slice(&quote_locale(random_source.as_deref().unwrap_or(b"getrandom")));
+                m.extend_from_slice(&quote_locale(
+                    random_source.as_deref().unwrap_or(b"getrandom"),
+                ));
                 m.extend_from_slice(b": end of file");
                 m.push(b'\n');
                 stderr_write(&m);
@@ -469,7 +471,9 @@ fn main() -> ExitCode {
             Err(RandErr::Read(e)) => {
                 let mut m = prog_name();
                 m.extend_from_slice(b": ");
-                m.extend_from_slice(&quote_locale(random_source.as_deref().unwrap_or(b"getrandom")));
+                m.extend_from_slice(&quote_locale(
+                    random_source.as_deref().unwrap_or(b"getrandom"),
+                ));
                 m.extend_from_slice(b": read error: ");
                 m.extend_from_slice(
                     e.to_string()
