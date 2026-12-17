@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - shred(1)-compatible secure file overwrite/removal
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-shred-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
