@@ -1,6 +1,6 @@
 ---
 name: sigmaos-shred-maintenance
-description: Maintain SigmaOS-shred (system): shred(1)-compatible secure file overwrite/removal
+description: "Maintain SigmaOS-shred (system): shred(1)-compatible secure file overwrite/removal"
 ---
 
 # SigmaOS-shred Maintenance & Parity Skill
