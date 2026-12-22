@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS shred — overwrite a file to hide its contents"
+description = "shred(1)-compatible secure file overwrite/removal"
 license = "GPL-3.0-or-later"
 publish = false
 
