@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  shred
+- Provides:  `shred`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
